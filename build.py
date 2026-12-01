@@ -22,7 +22,7 @@ def footer():
    <div><h2>Shop</h2><a href="explore.html">All accessories</a><a href="brands.html">Browse brands</a><a href="categories.html">In-store product guide</a><a href="cart.html">Your cart</a></div>
    <div><h2>Visit Ashes</h2>{store_links}<a href="contact.html">Contact the shops</a><a href="locations.html#questions">Visitor questions</a></div>
    <div><h2>More from Ashes</h2><a href="story.html">Our story</a><a href="archive.html">Denton photo archive</a><a href="https://www.instagram.com/ashes.tx/" target="_blank" rel="noopener">Instagram ↗</a><a href="catalog-about.html">About the catalog and checkout</a></div>
-   </div><div class="footer-bottom"><span>Independent website</span><span><a class="cleargrain-credit" href="https://cleargraindocs.com">Built by Cleargrain</a></span><a href="https://www.ashestx.com/" target="_blank" rel="noopener">Original website ↗</a></div></footer>"""
+   </div><div class="footer-bottom"><span>Independent website</span><span><a class="cleargrain-credit" href="https://cleargraindocs.com"><img src="assets/cleargrain-credit-mark.png" alt="" width="20" height="20" style="display:inline-block;vertical-align:middle;margin-inline-end:.4em;object-fit:contain"> Built by Cleargrain</a></span><a href="https://www.ashestx.com/" target="_blank" rel="noopener">Original website ↗</a></div></footer>"""
 def page(name,title,desc,body,active=''):
  home_style='<link rel="stylesheet" href="assets/home.css?v=counter-20261117">' if name=='index.html' else ''
  extra_styles = ['browse.css'] if name.startswith('product-') or name in ('explore.html', 'merchandise.html', 'brands.html') else []
