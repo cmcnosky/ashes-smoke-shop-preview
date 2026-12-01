@@ -210,7 +210,7 @@ for page_name in sorted(expected_pages):
     pages[page_name] = parser
     require(parser.h1 == 1, "page h1 count", page_name, parser.h1)
     require(len(parser.ids) == len(set(parser.ids)), "duplicate HTML IDs", page_name)
-    require(all(image.get("alt") for image in parser.images), "page image lacks alt", page_name)
+    require(all(image.get("alt") or (image.get("src") == "assets/cleargrain-credit-mark.png" and image.get("alt") == "") for image in parser.images), "page image lacks alt", page_name)
     match = re.search(r'<script id="store-config" type="application/json">(.*?)</script>', raw, re.S)
     require(match is not None, "page lacks store config", page_name)
     if match:

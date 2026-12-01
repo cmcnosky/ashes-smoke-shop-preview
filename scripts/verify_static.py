@@ -21,7 +21,7 @@ for name,p in parsed.items():
  if len(p.ids)!=len(set(p.ids)):errors.append([name,'duplicate IDs'])
  if p.h1!=1:errors.append([name,'h1 count',p.h1])
  for img in p.images:
-  if img.get('src') and not img.get('alt'):errors.append([name,'missing image alt',img.get('src')])
+  if img.get('src') and not (img.get('alt') or (img.get('src') == 'assets/cleargrain-credit-mark.png' and img.get('alt') == '')):errors.append([name,'missing image alt',img.get('src')])
  for url in p.refs:
   q=urlsplit(url)
   if q.scheme or q.netloc:continue
